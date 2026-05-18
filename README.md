@@ -52,7 +52,7 @@ team design strategies to convert casual riders into annual members.
 
 ## Live Dashboard
 View the interactive Tableau dashboard here:
-[Cyclistic Bike-Share Dashboard]([HERE](https://public.tableau.com/app/profile/matthias.atitso/viz/Cyclistic__Analysis_Viz/Dashboard1))
+(https://public.tableau.com/app/profile/matthias.atitso/viz/Cyclistic__Analysis_Viz/Dashboard1)
 
 ## Data Source
 Divvy trip data made available by Motivate International Inc.
