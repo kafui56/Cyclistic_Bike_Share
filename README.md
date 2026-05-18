@@ -1,5 +1,3 @@
-# Cyclistic_Bike_Share
-Capstone Project for Google Data Analyicts Certificate
 # Cyclistic Bike-Share Analysis
 
 ## Overview
